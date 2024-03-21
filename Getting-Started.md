@@ -11,3 +11,6 @@
 7. Call `DiscordSDK.command_authenticate("OAUTH2_ACCESS_TOKEN_YOU_GOT_FROM_YOUR_BACKEND")`
 8. Everything should be working now! Except signals. Call `DiscordSDK.subscribe_to_events()` to get all dispatch events in `dispatch_*` signals.
     - You have to call this function after the authentication flow. Otherwise you will get unauthorized errors
+
+
+> Fun fact: You can load this repository in Godot to load it as a sample project
