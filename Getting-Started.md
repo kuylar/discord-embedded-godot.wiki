@@ -1,6 +1,6 @@
 1. To use this SDK, copy the correct DiscordSDK.gd file to your project.
     - For Godot 3.x: https://github.com/kuylar/discord-embedded-godot/blob/master/plugins/DiscordEmbeddedSDK/DiscordSDK.gd
-    - For Godot 4.x: *in development*
+    - For Godot 4.x: https://github.com/kuylar/discord-embedded-godot/blob/godot-4/plugins/DiscordEmbeddedSDK/DiscordSDK.gd
 2. In Project Settings, add the script as an AutoLoad script.
 3. In your scripts, call `DiscordSDK.init("YOUR_CLIENT_ID")` in `_ready()`
 4. Wait for the `dispatch_ready` event to be fired.
