@@ -8,9 +8,15 @@
 5. Call `DiscordSDK.command_authorize("code", ["list", "of", "oauth2", "scopes", "you", "want", "to", "use"], "")`
     - All functions prefixed with `command_` are async functions. Make sure to yield/await them!
 6. Do the OAuth flow with the code you received from the function call
+    - In the example code, an endpoint named `/api/auth` is used. This endpoint is neither included by Discord or Godot. You must implement the server-side part of the OAuth flow and point your code to call that endpoint.
 7. Call `DiscordSDK.command_authenticate("OAUTH2_ACCESS_TOKEN_YOU_GOT_FROM_YOUR_BACKEND")`
 8. Everything should be working now! Except signals. Call `DiscordSDK.subscribe_to_events()` to get all dispatch events in `dispatch_*` signals.
     - You have to call this function after the authentication flow. Otherwise you will get unauthorized errors
 
+> [!NOTE]
+> While loading your export in Discord, make sure to load the exported HTML directly. Putting it in an iframe WILL break functionality
 
-> Fun fact: You can load this repository in Godot to load it as a sample project
+> [!WARNING]
+> Note that due to strict CORS limitations, your client can only connect to `https://<client-id>.discordsays.com`. See more about URL mappings [here](https://discord.com/developers/docs/activities/development-guides#url-mapping)
+
+> Fun fact: This repository also works as a sample project! You can load it directly inside Godot
