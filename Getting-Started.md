@@ -1,9 +1,3 @@
-> [!WARNING]
-> Discord forces ALL assets to load through `/.proxy`, which means the default Godot exports will not work. You should use a custom shell that lets Godot to load all the files with that limitation in mind.
-> 
-> Example shells:
-> - [FlooferLand's HTML shell](https://gist.github.com/FlooferLand/addf7b5e9e3da83b08fce8e18c7a5811)
-
 1. To use this SDK, copy the correct DiscordSDK.gd file to your project.
     - For Godot 3.x: https://github.com/kuylar/discord-embedded-godot/blob/master/plugins/DiscordEmbeddedSDK/DiscordSDK.gd
         - 3.x is no longer supported and will not receive any updates. The script should be simple, and if required, you should be able to add new commands & events
